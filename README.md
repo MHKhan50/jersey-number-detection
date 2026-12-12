@@ -41,6 +41,8 @@ is the mean ± standard deviation over three seeds (0, 1, 2), trained on a Kaggl
 | YOLO11n | no | 384 | 0.380 ± 0.020 | 0.651 ± 0.021 | 0.408 ± 0.027 | 0.566 ± 0.008 | 45 min |
 | YOLO11n | COCO | 640 | 0.413 ± 0.012 | 0.696 ± 0.021 | 0.453 ± 0.011 | 0.586 ± 0.020 | 22 min |
 
+![AP by detector](figures/detectors_ap.png)
+
 Per-seed tables with 95% bootstrap intervals are in
 [`docs/experiments/2026-11-01_kaggle_t4/`](docs/experiments/2026-11-01_kaggle_t4/) (JerseyNet and
 baselines, commit `8a40029`) and
