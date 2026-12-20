@@ -318,6 +318,8 @@ If you use the code, cite the software (version 2.1.0,
 
 [MIT](LICENSE).
 
-## Author
+## Authors
 
-**Muzammal Hussain**, Software Engineer, Data Scientist and AI Researcher
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
