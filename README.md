@@ -293,6 +293,11 @@ tests/            pytest suite
 * JerseyNet and YOLOv8n differ in input size and pretraining, so that comparison is between
   systems, not architectures.
 
+## Datasets, models and demos
+
+- Jersey-2 images (Kaggle): <https://www.kaggle.com/datasets/muzammalhussain11/jersey-2>
+- Model (Hugging Face): <https://huggingface.co/MHkhan50/jerseynet-onnx>
+
 ## Citation
 
 If you use the results, please cite the preprint:
